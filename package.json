@@ -1,0 +1,20 @@
+{
+  "name": "nixon",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/postbuild.mjs",
+    "watch": "node scripts/build.mjs -w",
+    "make": "node scripts/make.mjs"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^29.0.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@swc/core": "^1.15.11",
+    "@swc/helpers": "^0.5.18",
+    "esbuild": "^0.27.2",
+    "rollup": "^4.57.1",
+    "rollup-plugin-esbuild": "^6.2.1",
+    "typescript": "^5.9.3",
+    "vendetta-types": "^2.4.21"
+  }
+}

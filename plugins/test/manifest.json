@@ -1,0 +1,8 @@
+{
+  "name": "test",
+  "description": "Adds a /test slash command that replies with an ephemeral \"test\".",
+  "main": "src/index.ts",
+  "vendetta": {
+    "icon": "ic_application_command_24px"
+  }
+}

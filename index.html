@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>nixon plugins</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:system-ui,sans-serif;max-width:700px;margin:0 auto;padding:32px;line-height:1.6}
+code{background:#161b22;padding:.2em .4em;border-radius:6px}
+</style>
+</head>
+<body>
+<h1>nixon</h1>
+<p>Plugin repo. Copy a plugin link and paste it into the Plugins page of your client.</p>
+<ul id="list"></ul>
+<script>
+const plugins = ["test"];
+const base = location.origin;
+document.getElementById("list").innerHTML = plugins
+  .map(p => `<li><strong>${p}</strong><br><code>${base}/${p}</code></li>`).join("");
+</script>
+</body>
+</html>
